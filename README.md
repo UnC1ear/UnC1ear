@@ -10,7 +10,7 @@
 
 ### 01 // IDENTITY
 
-我是 UnClear，一名计算机爱好者。  
+我是 UnClear，物理本科在读，一名计算机爱好者。  
 关注**全栈开发**、**Linux 运维**、Web 光学交互实验，以及把日常痛点做成顺手的 AI 工具。
 
 Computer enthusiast focused on full-stack dev, Linux ops, Web optical experiments, and practical AI tooling.
