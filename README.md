@@ -24,7 +24,7 @@ Computer enthusiast focused on full-stack dev, Linux ops, Web optical experiment
 | MODULE | STACK |
 | :--- | :--- |
 | `LANGUAGES` | `C / C++` · `Python` · `JavaScript / TypeScript` · `Go (Exploring)` |
-| `FULL-STACK` | `React` · `Astro` · `Tailwind CSS` · `HTML / CSS` |
+| `FULL-STACK` | `React` · `Tailwind CSS` · `HTML / CSS` |
 | `AI & ML` | `PyTorch` · `AI Tooling & Automation` |
 | `OPS & INFRA` | `Linux` · `Docker` · `Nginx` · `Git` · `多节点自托管与自动化运维` |
 
