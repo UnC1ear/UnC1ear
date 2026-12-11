@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="16" />
+    </clipPath>
+    <clipPath id="pa-ct">
+      <circle cx="68.5" cy="51.5" r="14" />
+    </clipPath>
+    <clipPath id="pa-cb">
+      <circle cx="39.35" cy="80.65" r="14" />
+    </clipPath>
+    <mask id="pa-mc" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+      <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" />
+      <path d="M 18.5 12.5 V 56 A 25 25 0 0 0 68.5 56 V 12.5" fill="none" stroke="#000000" stroke-width="20" stroke-linecap="butt" clip-path="url(#pa-ct)" />
+    </mask>
+    <mask id="pa-mu" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+      <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" />
+      <path d="M 107.5 51.5 H 64 A 25 25 0 0 0 64 101.5 H 107.5" fill="none" stroke="#000000" stroke-width="20" stroke-linecap="butt" clip-path="url(#pa-cb)" />
+    </mask>
+    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7bd8f8" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+    <radialGradient id="optical-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7bd8f8" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#7bd8f8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#7bd8f8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="divider-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7bd8f8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#14232E" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#14232E" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Surface -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="#030608" />
+
+  <!-- Clipped Interior Graphics -->
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle Optical Grid -->
+    <rect x="1" y="1" width="1198" height="318" fill="url(#grid-pattern)" />
+
+    <!-- Right-side Optical Radial Glow & Geometric Aperture Motif -->
+    <circle cx="980" cy="163" r="190" fill="url(#optical-glow)" />
+    <g transform="translate(980 163)" stroke="#7bd8f8" fill="none">
+      <circle r="92" stroke-opacity="0.16" stroke-width="1" />
+      <circle r="68" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 6" />
+      <circle r="42" stroke-opacity="0.34" stroke-width="1.2" />
+      <circle r="15" stroke-opacity="0.55" stroke-width="1.2" />
+      <circle r="3" fill="#7bd8f8" fill-opacity="0.85" stroke="none" />
+      <!-- Crosshair Axes -->
+      <line x1="-102" y1="0" x2="-48" y2="0" stroke-opacity="0.18" stroke-width="1" />
+      <line x1="48" y1="0" x2="102" y2="0" stroke-opacity="0.18" stroke-width="1" />
+      <line x1="0" y1="-98" x2="0" y2="-48" stroke-opacity="0.18" stroke-width="1" />
+      <line x1="0" y1="48" x2="0" y2="98" stroke-opacity="0.18" stroke-width="1" />
+      <!-- Diagonal Refraction Line -->
+      <line x1="-82" y1="82" x2="82" y2="-82" stroke-opacity="0.18" stroke-width="1" />
+      <circle cx="48.1" cy="-48.1" r="2.5" fill="#7bd8f8" fill-opacity="0.7" stroke="none" />
+      <circle cx="-48.1" cy="48.1" r="2.5" fill="#7bd8f8" fill-opacity="0.4" stroke="none" />
+    </g>
+
+    <!-- Corner Registration Ticks -->
+    <g stroke="#7bd8f8" stroke-opacity="0.45" stroke-width="1.2">
+      <path d="M 24 36 V 24 H 36" />
+      <path d="M 1164 24 H 1176 V 36" />
+      <path d="M 24 284 V 296 H 36" />
+      <path d="M 1164 296 H 1176 V 284" />
+    </g>
+
+    <!-- Top HUD Strip -->
+    <text x="64" y="38" fill="#7d94a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">UNC1EAR.CN // DIGITAL ARCHIVE</text>
+    <text x="1116" y="38" text-anchor="end" fill="#7d94a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">STATUS: ONLINE · ARCHIVE NODE</text>
+    <circle cx="1132" cy="34" r="3.5" fill="#7bd8f8" />
+    <circle cx="1132" cy="34" r="7" fill="#7bd8f8" fill-opacity="0.2" />
+    <line x1="64" y1="58" x2="1136" y2="58" stroke="url(#divider-grad)" stroke-width="1" />
+
+    <!-- Main Identity: Original UC Interlocked Mark + UnClear Wordmark -->
+    <g transform="translate(52 84) scale(0.88)">
+      <g transform="translate(12 12) scale(0.8)">
+        <g fill="none" stroke="#eef4f8" stroke-width="12" stroke-linecap="butt">
+          <path d="M 107.5 51.5 H 64 A 25 25 0 0 0 64 101.5 H 107.5" mask="url(#pa-mc)" />
+          <path d="M 18.5 12.5 V 56 A 25 25 0 0 0 68.5 56 V 12.5" mask="url(#pa-mu)" />
+        </g>
+      </g>
+      <g fill="none" stroke="#eef4f8" stroke-width="7.0" stroke-linecap="butt" stroke-linejoin="miter">
+        <path d="M 121.2 34 V 69 A 14.8 14.8 0 0 0 150.8 69 V 34" />
+        <path d="M 169.2 49 V 86 M 169.2 63 A 11.8 11.8 0 0 1 192.8 63 V 86" />
+        <path d="M 251.3 41.8 A 23.8 23.8 0 1 0 251.3 78.2" />
+        <path d="M 267.2 34 V 86" />
+        <path d="M 317.8 67.5 A 16.3 16.3 0 1 0 314.3 77.5" />
+        <path d="M 285.2 67.5 H 321.3" />
+        <circle cx="349.5" cy="67.5" r="16.3" />
+        <path d="M 365.8 49 V 86" />
+        <path d="M 384.2 49 V 86 M 384.2 64 A 12.8 12.8 0 0 1 402.0 52.2" />
+      </g>
+    </g>
+
+    <!-- Tagline & Focus -->
+    <text x="64" y="224" fill="#7bd8f8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.4">SIGNAL THROUGH THE NOISE</text>
+    <text x="64" y="248" fill="#7d94a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6">FULL-STACK  /  OPS &amp; INFRA  /  AI LAB</text>
+
+    <!-- Bottom Footer Strip -->
+    <line x1="64" y1="268" x2="1136" y2="268" stroke="#14232E" stroke-width="1" />
+    <text x="64" y="294" fill="#7d94a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">PROFILE // 00-INDEX</text>
+    <text x="1136" y="294" text-anchor="end" fill="#7d94a6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">RHINE LAB ANALYSIS OS · UNC1EAR.CN</text>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" stroke="#14232E" stroke-width="1.5" />
+</svg>
