@@ -1,13 +1,3 @@
-<p align="center">
-  <a href="https://unc1ear.cn">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="UnClear — Signal Through The Noise" src="./assets/banner-dark.svg" width="100%" />
-    </picture>
-  </a>
-</p>
-
 ### 01 // IDENTITY
 
 我是 UnClear，物理本科在读，一名计算机爱好者。  
